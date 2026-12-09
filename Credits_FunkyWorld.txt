@@ -1,0 +1,32 @@
+Designer
+Nate Simonton
+
+Producer
+James Kea
+
+Programmers
+Juliana Milla
+Demetrius Zepeda
+
+Sound Effects
+
+Hove Audio - https://hoveaudio.itch.io/collectables-sound-effects-pack
+	1UPGet
+	Checkpoint_Reached
+	LevelClear
+jeageroni - https://jeageroni.itch.io/free-action-platformer-sound-effects
+	Teleport
+	PlayerDeath
+	EnemyPunched
+	ClimbingAbilityToggle
+OneShelfStudio - https://oneshelfstudio.itch.io/ultimate-8-bit-coin-sfx-pack
+	CoinGet_A
+	CoinGet_B
+	CoinGet_C
+	MedalGet_A
+Brackeys - https://brackeysgames.itch.io/brackeys-platformer-bundle
+	hurt
+	explosion
+	power_up
+	GlidingModeToggle
+	
